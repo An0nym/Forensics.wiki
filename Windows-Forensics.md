@@ -7,8 +7,16 @@ For copying registry hives:
 **RegRipper:** https://github.com/keydet89/RegRipper2.8
 
 **Command examples:** https://resources.infosecinstitute.com/registry-forensics-regripper-command-line-linux/#gref
+***
+
 
 # Volatility
+
+* **Docs:**
+
+  * https://github.com/volatilityfoundation/volatility/wiki/Volatility-Usage
+  * https://downloads.volatilityfoundation.org/releases/2.4/CheatSheet_v2.4.pdf
+
 
 * **Examples:**
 
@@ -27,3 +35,5 @@ For copying registry hives:
   * scanning cmdline: `volatility -f dump.vmem --profile=WinXPSP2x86 cmdscan`
    
   * dumping process: `volatility -f dump.vmem --profile=WinXPSP2x86 procdump -p 952 --dump-dir /tmp/`
+
+  * retrieve IE history: `volatility -f dump.vmem --profile=WinXPSP2x86 iehistory -p 1752`
