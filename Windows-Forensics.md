@@ -39,3 +39,5 @@ For copying registry hives:
   * dumping process: `volatility -f dump.vmem --profile=WinXPSP2x86 procdump -p 952 --dump-dir /tmp/`
 
   * retrieve IE history: `volatility -f dump.vmem --profile=WinXPSP2x86 iehistory -p 1752`
+
+  * retrieve process handles of type 'file': `volatility -f dump.vmem --profile=Win7SP1x64 handles -p 1760 -t file`
