@@ -22,7 +22,9 @@ For copying registry hives:
 
   * identify image: `volatility -f dump.vmem imageinfo`
 
-  * identify connections: `volatility -f dump.vmem --profile=WinXPSP2x86 connections`
+  * identify connections (XP): `volatility -f dump.vmem --profile=WinXPSP2x86 connections`
+
+  * identify connections (Others): `volatility -f dump.vmem --profile=Win7SP1x64 netscan`
 
   * identify all connections: `volatility -f dump.vmem --profile=WinXPSP2x86 connscan`
 
